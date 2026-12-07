@@ -27,7 +27,7 @@
    585,
    650
   ],
-  "xpModifier": 1.0,
+  "xpModifier": 1,
   "introduced": "Launch",
   "milestones": [
    {
@@ -205,7 +205,7 @@
    785,
    870
   ],
-  "xpModifier": 1.0,
+  "xpModifier": 1,
   "introduced": "Launch",
   "milestones": [
    {
@@ -383,7 +383,7 @@
    755,
    840
   ],
-  "xpModifier": 1.0,
+  "xpModifier": 1,
   "introduced": "Launch",
   "milestones": [
    {
@@ -561,7 +561,7 @@
    700,
    780
   ],
-  "xpModifier": 1.0,
+  "xpModifier": 1,
   "introduced": "Launch",
   "milestones": [
    {
@@ -726,13 +726,14 @@
    "DPS"
   ],
   "confidence": "approximate",
-  "summary": "Flexible ranged DPS; discounts Heli Pilots and Aces in range.",
+  "summary": "Flexible ranged DPS. v58 reworked her workshop around Tinker Targets (Tack Shooters, Subs, Aces, Helis, Spike Factories, Bloonscrappers): they get pierce, discounts and faster ability recharge in its radius, and big spending there powers her up.",
   "sources": [
    "wiki-heli",
    "wiki-ace",
    "wiki-hero-rosalia",
    "wiki-hero-xp",
-   "wiki-hero-skins"
+   "wiki-hero-skins",
+   "steam-v58"
   ],
   "cost": [
    745,
@@ -753,19 +754,23 @@
    },
    {
     "level": 4,
-    "text": "Attacks faster the more Bloons are near."
+    "text": "Tinker Targets in her workshop radius get +1 pierce."
    },
    {
     "level": 6,
-    "text": "Monkey Aces and Heli Pilots near her workshop get cheaper upgrades."
+    "text": "Tinker Targets near her workshop cost 10% less, and moving ones travel 20% faster."
    },
    {
     "level": 7,
-    "text": "Hovers and can use Flight Boost to chase Bloons over the whole map."
+    "text": "Ability – Flight Boost: carries both weapons, chases faster and can pursue bloons over the whole map."
    },
    {
     "level": 10,
     "text": "Kinetic Charge: stores damage dealt to a Bloon, then detonates."
+   },
+   {
+    "level": 11,
+    "text": "Spark of Brilliance: every $5,000 of Tinker Targets in her workshop radius gives an Inspired stack (+5% attack and move speed, up to 10)."
    },
    {
     "level": 13,
@@ -773,7 +778,7 @@
    },
    {
     "level": 20,
-    "text": "The Anti-Bloon costs 30% less; triple Scatter Missiles."
+    "text": "Repurposed Parts: tier 5 Tinker Target upgrades cost 1% less per Inspired stack (up to 30% in total with level 6)."
    }
   ],
   "camoLevel": null,
@@ -782,22 +787,39 @@
   "tips": [
    "Most of her damage is the laser; use grenades for grouped cleanup.",
    "Scatter Missile is excellent for clearing a tough clump.",
-   "Before level 13 only her enhanced 10th laser shot can hurt Lead; from 13 the laser is Plasma."
+   "Before level 13 only her enhanced 10th laser shot can hurt Lead; from 13 the laser is Plasma.",
+   "v58: spend big on Tinker Targets inside her workshop radius to stack Inspired; from level 20 it also discounts their tier 5s."
   ],
   "pairs": [
    {
     "unit": "ace",
-    "note": "Cheaper upgrades for aircraft near her workshop."
+    "note": "Tinker Target: pierce, discounts and ability recharge near her workshop."
    },
    {
     "unit": "heli",
-    "note": "Cheaper upgrades for aircraft near her workshop."
+    "note": "Tinker Target: pierce, discounts and ability recharge near her workshop."
+   },
+   {
+    "unit": "tack",
+    "note": "A Tinker Target since v58."
+   },
+   {
+    "unit": "sub",
+    "note": "A Tinker Target since v58."
+   },
+   {
+    "unit": "spike",
+    "note": "A Tinker Target since v58."
+   },
+   {
+    "unit": "bloonscrapper",
+    "note": "A Tinker Target; moving Bloonscrappers travel faster from level 6."
    }
   ],
   "levels": [
    {
     "level": 1,
-    "text": "Flies around her workshop firing a laser."
+    "text": "Hovers over the battlefield firing a laser; her workshop can switch her between staying put and flying."
    },
    {
     "level": 2,
@@ -809,7 +831,7 @@
    },
    {
     "level": 4,
-    "text": "Attacks faster the more Bloons are near her."
+    "text": "Tinker Targets in her workshop radius get +1 pierce."
    },
    {
     "level": 5,
@@ -817,11 +839,11 @@
    },
    {
     "level": 6,
-    "text": "Nearby Monkey Aces and Heli Pilots get cheaper upgrades."
+    "text": "Tinker Targets near her workshop cost 10% less, and moving ones travel 20% faster."
    },
    {
     "level": 7,
-    "text": "Jetpack: she hovers over the map. Ability – Flight Boost: nearby aircraft fly faster and she chases Bloons anywhere."
+    "text": "Ability – Flight Boost: carries both weapons, chases faster and can pursue bloons over the whole map."
    },
    {
     "level": 8,
@@ -837,7 +859,7 @@
    },
    {
     "level": 11,
-    "text": "Higher max speed boost from nearby Bloons."
+    "text": "Spark of Brilliance: every $5,000 of Tinker Targets in her workshop radius gives an Inspired stack (+5% attack and move speed, up to 10)."
    },
    {
     "level": 12,
@@ -857,15 +879,15 @@
    },
    {
     "level": 16,
-    "text": "Kinetic Charge and Scatter Missile recharge sooner."
+    "text": "All her abilities recharge sooner, and Tinker Target abilities recharge 15% faster."
    },
    {
     "level": 17,
-    "text": "Higher max speed boost again."
+    "text": "Up to 20 Inspired stacks; Tech Terror and tier 4+ Dartling Gunners count as Tinker Targets."
    },
    {
     "level": 18,
-    "text": "Flight Boost recharges much sooner."
+    "text": "Kinetic Charge hits much harder (4,000) and Scatter Missile fires double missiles."
    },
    {
     "level": 19,
@@ -873,7 +895,7 @@
    },
    {
     "level": 20,
-    "text": "Anti-Bloon upgrade 30% cheaper; triple Scatter Missiles; much stronger Kinetic Charge."
+    "text": "Repurposed Parts: tier 5 Tinker Target upgrades cost 1% less per Inspired stack (up to 30% in total with level 6)."
    }
   ],
   "skins": [
@@ -1241,7 +1263,8 @@
    "wiki-overclock",
    "wiki-hero-pat",
    "wiki-hero-xp",
-   "wiki-hero-skins"
+   "wiki-hero-skins",
+   "steam-v58"
   ],
   "cost": [
    680,
@@ -1286,7 +1309,8 @@
   "bestFor": "A very map-dependent hero whose value is stalling blimps and his level 3 buff. Best on maps where his short range reaches every path.",
   "tips": [
    "Rallying Roar is best on fast, low-damage towers like The Tack Zone and Super Maelstrom.",
-   "Big Squeeze switches off his stun: save it for rounds with few blimps (60, 80, 85, 87, 97)."
+   "Big Squeeze switches off his stun: save it for rounds with few blimps (60, 80, 85, 87, 97).",
+   "v58: his Ceramic bonus damage now grows with his area damage."
   ],
   "pairs": [
    {
@@ -1341,7 +1365,7 @@
    },
    {
     "level": 10,
-    "text": "Ability – Big Squeeze: grabs a MOAB, BFB, visible DDT or ZOMG and crushes it over 5s."
+    "text": "Ability – Big Squeeze: grabs a MOAB, BFB, visible DDT or ZOMG and crushes it over 5s; since v58 its surviving children lose Fortified."
    },
    {
     "level": 11,
@@ -1777,7 +1801,7 @@
    700,
    780
   ],
-  "xpModifier": 1.0,
+  "xpModifier": 1,
   "introduced": "Version 20.0",
   "milestones": [
    {
@@ -2129,7 +2153,8 @@
    "steam-v57",
    "wiki-hero-brickell",
    "wiki-hero-xp",
-   "wiki-hero-skins"
+   "wiki-hero-skins",
+   "steam-v58"
   ],
   "cost": [
    765,
@@ -2178,7 +2203,8 @@
   "bestFor": "Water defenses: Buccaneers, Subs and amphibious towers on water. Naval Tactics is burst damage and Mega Mines delete blimps.",
   "tips": [
    "Mega Mines can be stockpiled across rounds.",
-   "From level 8, amphibious towers on water (Symphonic Resonance, Popseidon, Absolute Zero) get Naval Tactics too."
+   "From level 8, amphibious towers on water (Symphonic Resonance, Popseidon, Absolute Zero) get Naval Tactics too.",
+   "v58 nerfed her: weaker Sea Mines at levels 9, 12 and 17 and longer Mega Mine cooldowns."
   ],
   "pairs": [
    {
@@ -2233,7 +2259,7 @@
    },
    {
     "level": 10,
-    "text": "Ability – Mega Mine: a huge mine on any water that triggers on MOABs and stuns around it; lasts 3 rounds."
+    "text": "Ability – Mega Mine: a huge mine on any water that triggers on MOABs and stuns around it; lasts 90s with a 75s cooldown since v58."
    },
    {
     "level": 11,
@@ -2492,7 +2518,7 @@
    810,
    900
   ],
-  "xpModifier": 1.0,
+  "xpModifier": 1,
   "introduced": "Version 31.0",
   "milestones": [
    {
@@ -3197,7 +3223,8 @@
   "sources": [
    "wiki-hero-dan",
    "wiki-hero-xp",
-   "wiki-hero-skins"
+   "wiki-hero-skins",
+   "steam-v58"
   ],
   "cost": [
    555,
@@ -3235,7 +3262,8 @@
   "tips": [
    "His base form is usually preferred for its support; the Masqued Macaque is good in ABR for its Camo and Lead.",
    "Use Transform's damage burst on hard grouped early rounds.",
-   "His base form has no Camo detection or Lead popping of its own; the Masqued Macaque form has both."
+   "His base form has no Camo detection or Lead popping of its own; the Masqued Macaque form has both.",
+   "v58: his sword pierces less (levels 2, 11, 15), Distract triggers less often, and the Masqued Macaque attacks faster from level 9 with a 45s Warcry at 17."
   ],
   "pairs": [
    {

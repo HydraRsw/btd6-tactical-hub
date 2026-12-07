@@ -10,7 +10,8 @@
    "rules": [
     "A modified Boss Challenge: beat all five boss tiers before round 140 starts (tiers arrive on rounds 40, 60, 80, 100 and 120).",
     "Usually Medium with $650, 200 lives (100 in Elite) and up to 4 Paragons; some weeks restrict towers, heroes or modes.",
-    "Elite opens in single player after you beat tier 5 Normal. Ranked mode scores by fastest time, least cash or least tiers."
+    "Elite opens in single player after you beat tier 5 Normal. Ranked mode scores by fastest time, least cash or least tiers.",
+    "Gameplay mods from the v58 Mod Editor never run in Boss Events, Races or Contested Territory."
    ],
    "tips": [
     "Paragons are the main boss damage: each 20 degrees adds 25% boss damage, and Elite bosses take double from them.",
@@ -19,7 +20,8 @@
    ],
    "sources": [
     "wiki-boss-event",
-    "wiki-boss-events"
+    "wiki-boss-events",
+    "steam-v58"
    ]
   },
   {
@@ -76,10 +78,12 @@
    "tips": [
     "Banner tiles give the most points; Relic tiles give your team useful bonuses on every tile.",
     "Coordinate with your team about who takes which tile type.",
-    "Up to four Relics from tiles can be used at a time, plus shop Relics bought with team trophies."
+    "Up to four Relics from tiles can be used at a time, plus shop Relics bought with team trophies.",
+    "Since v58, retries and checkpoints cost a quarter of what they used to."
    ],
    "sources": [
-    "wiki-ct"
+    "wiki-ct",
+    "steam-v58"
    ]
   }
  ]

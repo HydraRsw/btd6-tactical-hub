@@ -44,7 +44,8 @@
    "wiki-tower-dart",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -1010,7 +1011,8 @@
    "wiki-tower-bomb",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -1420,7 +1422,7 @@
     "upgrade": "Ballistic Obliteration Missile Bunker",
     "kind": "paragon",
     "cooldown": "30s",
-    "text": "Launches a huge homing missile that drops explosions along its flight and hits its target for 150,000.",
+    "text": "Launches a huge homing missile that drops explosions along its flight and hits its target for 200,000 (150,000 before v58).",
     "path": null,
     "tier": null,
     "paragon": "bomb-bunker"
@@ -1956,7 +1958,8 @@
    "wiki-tower-ice",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -2413,7 +2416,7 @@
     "path": "2-4-0",
     "kind": "situational",
     "name": "Glue Strike",
-    "note": "Mid-game support (1-4-0 late). Glued targets take extra damage from other towers. v57: Glue Strike costs more ($4,000 → $4,500) and Glue Splatter less ($970 → $650)."
+    "note": "Mid-game support (1-4-0 late). Glued targets take extra damage from other towers. Glue Strike keeps getting pricier: $4,000 → $4,500 (v57) → $6,000 (v58)."
    },
    {
     "path": "0-2-5",
@@ -2432,7 +2435,8 @@
    "wiki-tower-glue",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -2468,7 +2472,8 @@
    ],
    "normal": [
     "MOAB Glue and Relentless Glue are recommended support for rounds 90+.",
-    "Glue Storm is Freeplay support: 2-5-0, or 0-5-2 with The Final Harmonic."
+    "Glue Storm is Freeplay support: 2-5-0, or 0-5-2 with The Final Harmonic.",
+    "v58: the base glue wears off sooner (11s → 9s) and The Bloon Solver's lingering puddles do less damage."
    ]
   },
   "synergies": [
@@ -2545,10 +2550,10 @@
       2340
      ],
      [
-      3825,
-      4500,
-      4860,
-      5400
+      5100,
+      6000,
+      6480,
+      7200
      ],
      [
       13600,
@@ -2897,7 +2902,8 @@
    "wiki-tower-desperado",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -2931,7 +2937,8 @@
     "The Blazing Sun is a cheap tier 1 boss option; Bounty Hunter marking boosts damage on blimps."
    ],
    "normal": [
-    "Strong early game with long range; the standard-game and Freeplay guides don't cover it yet."
+    "Strong early game with long range; the standard-game and Freeplay guides don't cover it yet.",
+    "v58 nerfs: Golden Justice crits deal x6 instead of x8, and Avenger / Desert Phantom knock blimps back less."
    ]
   },
   "synergies": [
@@ -3364,7 +3371,8 @@
    "wiki-camo-detection",
    "wiki-v57-1",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -3398,7 +3406,8 @@
     "Elite Defender (2-0-5) can solo Lych from far away and has camo for Phayze.",
     "Cripple MOAB (5-0-2) is a key blimp debuff.",
     "v57 added the S.P.I.D.E.R. Monkey Paragon.",
-    "v57.1 restored Elite Defender's 4× life-loss speed boost."
+    "v57.1 restored Elite Defender's 4× life-loss speed boost.",
+    "v58: the Ammo Drop crate now lasts 24 shots instead of 6, but its shrapnel pierces less."
    ],
    "normal": [
     "Dart + Sniper is a standard opener.",
@@ -3862,7 +3871,8 @@
    "wiki-tower-sub",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -4348,7 +4358,8 @@
    "wiki-tower-bucc",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -4376,7 +4387,8 @@
   "tips": {
    "chimps": [
     "Water only. Carrier Flagship and Pirate Lord are win conditions with Brickell.",
-    "Merchantman and its upgrades earn nothing in CHIMPS."
+    "Merchantman and its upgrades earn nothing in CHIMPS.",
+    "v58: Double Shot is $100 cheaper ($325) and Destroyer $100 pricier ($3,450)."
    ],
    "boss": [
     "Merchantmen + Central Markets + Trade Empire replace Banana Farms on water maps.",
@@ -4415,16 +4427,16 @@
       330
      ],
      [
-      360,
-      425,
-      460,
-      510
+      275,
+      325,
+      350,
+      390
      ],
      [
-      2850,
-      3350,
-      3620,
-      4020
+      2935,
+      3450,
+      3725,
+      4140
      ],
      [
       6800,
@@ -5805,7 +5817,8 @@
    "wiki-tower-mortar",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -5995,6 +6008,16 @@
     "name": "Budget Battery",
     "effect": "Artillery Battery costs $600 less.",
     "cost": "500 MM"
+   },
+   {
+    "name": "Explosive Entry",
+    "effect": "If a base Mortar is your only non-hero tower, it fires twice as fast with 75% less pierce.",
+    "cost": "Free"
+   },
+   {
+    "name": "Comortarated Strike",
+    "effect": "Ability that re-aims every Mortar at once.",
+    "cost": "1000 MM"
    }
   ],
   "modeRoutes": {
@@ -6271,7 +6294,8 @@
    "wiki-tower-dartling",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -6302,7 +6326,8 @@
     "Infinite range and aimable: strongest on open maps."
    ],
    "boss": [
-    "Ray of Doom and Plasma Accelerator for boss damage; M.A.D against Lych and Bloonarius."
+    "Ray of Doom and Plasma Accelerator for boss damage; M.A.D against Lych and Bloonarius.",
+    "v58: M.A.D is cheaper ($65,000 → $55,000) but its ability hits blimps for 200 instead of 250."
    ],
    "normal": [
     "BADS, Plasma Accelerator, Ray of Doom and BEZ are standard-game carries.",
@@ -6381,10 +6406,10 @@
       6000
      ],
      [
-      55250,
-      65000,
-      70200,
-      78000
+      46750,
+      55000,
+      59400,
+      66000
      ]
     ],
     [
@@ -6448,7 +6473,7 @@
   "knowledge": [
    {
     "name": "Emergency Unlock",
-    "effect": "Ability that unlocks locked Dartlings and speeds their swivel (can interfere with hotkeys).",
+    "effect": "On/off toggle that unlocks locked Dartlings; the swivel speed boost lasts 15s after switching it on.",
     "cost": "Free"
    },
    {
@@ -6730,7 +6755,8 @@
    "wiki-tower-wizard",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -6758,7 +6784,8 @@
   "tips": {
    "chimps": [
     "Archmage (5-2-0) does well on many Expert maps and excels on DDT rounds, but needs camo support and struggles with Super Ceramics.",
-    "Wall of Fire (1-2-0) is cheap CHIMPS support."
+    "Wall of Fire (1-2-0) is cheap CHIMPS support.",
+    "v58: Shimmer (Camo stripping) is cheaper ($1,500 → $1,300); Necromancer: Unpopped Army costs $200 more."
    ],
    "boss": [
     "Wizard Lord Phoenix and Archmage against Dreadbloon.",
@@ -6866,16 +6893,16 @@
       360
      ],
      [
-      1275,
-      1500,
-      1620,
-      1800
+      1105,
+      1300,
+      1405,
+      1560
      ],
      [
-      2380,
-      2800,
-      3025,
-      3360
+      2550,
+      3000,
+      3240,
+      3600
      ],
      [
       22525,
@@ -7225,7 +7252,8 @@
    "wiki-tower-super",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -7430,6 +7458,11 @@
     "name": "There Can Be Only One",
     "effect": "A hidden effect for True Sun God; see the wiki page for what it does.",
     "cost": "500 MM"
+   },
+   {
+    "name": "Sun's Enlightenment",
+    "effect": "The Temple sacrifice screen shows what each category adds and marks in red the one that will not count.",
+    "cost": "1000 MM"
    }
   ],
   "modeRoutes": {
@@ -7718,7 +7751,8 @@
    "wiki-tower-ninja",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -7900,7 +7934,7 @@
   "knowledge": [
    {
     "name": "Cheaper Doubles",
-    "effect": "Double Shot costs $100 less.",
+    "effect": "Double Shot costs $50 less.",
     "cost": "Free"
    },
    {
@@ -7910,7 +7944,7 @@
    },
    {
     "name": "Deadly Tranquility",
-    "effect": "Bloonjitsu and Grandmaster Ninja throw an extra shuriken.",
+    "effect": "Your highest-tier (or first-placed) Bloonjitsu or Grandmaster Ninja throws an extra shuriken.",
     "cost": "500 MM"
    }
   ],
@@ -8181,7 +8215,8 @@
    "wiki-tower-alch",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -9084,23 +9119,23 @@
   "category": "Magic",
   "icon": "waves",
   "tiers": {
-   "chimps": "B",
+   "chimps": "C",
    "boss": "B",
    "normal": "B"
   },
-  "bestRoute": "3-0-1",
+  "bestRoute": "x-x-5",
   "roles": [
    "Buff",
    "DPS"
   ],
   "confidence": "approximate",
-  "summary": "Amphibious Magic tower (35% more range in water). The top path's Abyssal creature adds pierce to nearby Monkeys. Tier 5s: Lord of the Abyss, Popseidon and The Final Harmonic.",
+  "summary": "Amphibious Magic tower (30% more range in water since v58). Since v58 the Abyss Dweller pierce aura is a Monkey Knowledge point (Coral Sharpening), so it is gone in CHIMPS. Tier 5s: Lord of the Abyss, Popseidon and The Final Harmonic.",
   "routes": [
    {
-    "path": "3-0-1",
+    "path": "x-x-5",
     "kind": "optimal",
-    "name": "Abyss Dweller",
-    "note": "Listed as a CHIMPS support pick for its pierce boost to nearby towers."
+    "name": "The Final Harmonic",
+    "note": "Hypnosis and detonation damage; the bottom path supports heroes and Magic Monkeys."
    },
    {
     "path": "x-5-x",
@@ -9109,10 +9144,10 @@
     "note": "Freezing tridents and an ice-ball ability; Silas lengthens its freeze."
    },
    {
-    "path": "x-x-5",
+    "path": "3-0-1",
     "kind": "situational",
-    "name": "The Final Harmonic",
-    "note": "Hypnosis and detonation damage; the bottom path supports heroes and Magic Monkeys."
+    "name": "Abyss Dweller",
+    "note": "v58 moved the pierce aura to the Coral Sharpening Monkey Knowledge, which CHIMPS disables, so Abyss Dweller no longer buffs nearby towers there. Still a fine Echosense / damage pick."
    }
   ],
   "sources": [
@@ -9124,7 +9159,9 @@
    "wiki-tower-mermonkey",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58",
+   "fan-monkey-knowledge"
   ],
   "upgrades": [
    [
@@ -9151,8 +9188,8 @@
   ],
   "tips": {
    "chimps": [
-    "Abyss Dweller (3-0-1) is a support pick: its creature adds pierce to nearby towers.",
-    "35% more range in water; stack Echosense Network for more."
+    "v58 moved the pierce aura to the Coral Sharpening Monkey Knowledge, which CHIMPS disables, so Abyss Dweller no longer buffs nearby towers there. Still a fine Echosense / damage pick.",
+    "30% more range in water (35% before v58); stack Echosense Network for more."
    ],
    "boss": [
     "Popseidon's freeze lasts longer with Silas."
@@ -9297,12 +9334,29 @@
    "leadText": "Riptide Champion (x-3-x).",
    "purple": "Pops Purple."
   },
-  "knowledge": [],
+  "knowledge": [
+   {
+    "name": "Coral Sharpening",
+    "effect": "Abyss Dweller (3xx) and up give nearby towers more pierce (the old built-in aura).",
+    "cost": "Free",
+    "keyPick": true
+   },
+   {
+    "name": "Make a Splash",
+    "effect": "Echosense stacks also make Mermonkey projectiles bigger.",
+    "cost": "250 MM"
+   },
+   {
+    "name": "The Ocean's Chosen",
+    "effect": "All Mermonkeys get 10% more range in water; a lone Mermonkey gets 10% cheaper upgrades and 50% longer freezes.",
+    "cost": "1000 MM"
+   }
+  ],
   "modeRoutes": {
    "chimps": {
     "path": "3-0-1",
     "name": "Abyss Dweller",
-    "note": "Abyss Dweller (3-0-1) is a support pick: its creature adds pierce to nearby towers."
+    "note": "v58 moved the pierce aura to the Coral Sharpening Monkey Knowledge, which CHIMPS disables, so Abyss Dweller no longer buffs nearby towers there. Still a fine Echosense / damage pick."
    },
    "boss": {
     "path": "x-5-x",
@@ -9528,19 +9582,19 @@
    "boss": "B",
    "normal": "B"
   },
-  "bestRoute": "5-x-x",
+  "bestRoute": "x-x-5",
   "roles": [
    "DPS",
    "Buff"
   ],
   "confidence": "new",
-  "summary": "Magic archer added in v56 and rebalanced in v57. Path 1 (Aerial Attunement → Zephyr Sense → Wind Weaver → Gale Sage → Farwind Seer) buffs range and gains camo at tier 2; path 2 ends in Stormwrath Archon; path 3 (Coldchain → Frozen Verdict → Winter's Mercy) cools Blastapopoulos and was strongly buffed against blimps.",
+  "summary": "Magic archer added in v56, rebalanced in v57 and v58. Path 1 (Aerial Attunement → Zephyr Sense → Wind Weaver → Gale Sage → Farwind Seer) buffs range and gains camo at tier 2; path 2 ends in Stormwrath Archon; path 3 (Coldchain → Frozen Verdict → Winter's Mercy) cools Blastapopoulos and v58 made Winter's Mercy much stronger.",
   "routes": [
    {
     "path": "5-x-x",
-    "kind": "optimal",
+    "kind": "situational",
     "name": "Farwind Seer",
-    "note": "Arrows hit harder the farther they fly. v57 made Wind Weaver and Gale Sage cheaper but cut Aerial Attunement's stacks to 3. Crosspath consensus is still forming."
+    "note": "Arrows hit harder the farther they fly. v58 cut its base damage (5 → 3) and halved the bonus per distance, and the base tower lost 1 pierce. Crosspath consensus is still forming."
    },
    {
     "path": "x-5-x",
@@ -9550,9 +9604,9 @@
    },
    {
     "path": "x-x-5",
-    "kind": "situational",
+    "kind": "optimal",
     "name": "Winter's Mercy",
-    "note": "v57 doubled its blimp damage (e.g. ZOMG 200 → 400) and it removes a lot of Blastapopoulos heat."
+    "note": "v58 buff: more pierce (6 → 10), 3x damage to frozen bloons, stronger and more numerous ice shards with longer freezes. Also removes a lot of Blastapopoulos heat."
    }
   ],
   "sources": [
@@ -9561,7 +9615,8 @@
    "steam-v57",
    "wiki-tower-skywarden",
    "wiki-camo-detection",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -9594,7 +9649,7 @@
     "Winter's Mercy path cools Blastapopoulos (v57 increased the heat reduction)."
    ],
    "normal": [
-    "Too new for the standard-game or Freeplay guides."
+    "v58 shifted power from Farwind Seer to Winter's Mercy; still too new for the standard-game or Freeplay guides."
    ]
   },
   "synergies": [
@@ -9747,9 +9802,9 @@
     "note": "Winter's Mercy path cools Blastapopoulos (v57 increased the heat reduction)."
    },
    "normal": {
-    "path": "5-x-x",
-    "name": "Farwind Seer",
-    "note": "Too new for the standard-game or Freeplay guides."
+    "path": "x-x-5",
+    "name": "Winter's Mercy",
+    "note": "v58 buff: more pierce (6 → 10), 3x damage to frozen bloons, stronger and more numerous ice shards with longer freezes. Also removes a lot of Blastapopoulos heat."
    }
   },
   "upgradeInfo": [
@@ -10251,7 +10306,8 @@
    "wiki-tower-spike",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -10284,7 +10340,8 @@
    ],
    "boss": [
     "Spike Storm's ability handles the R100 BAD; Carpet of Spikes is good against bosses.",
-    "Mega Massive Munitions Factory is one of the highest-damage Paragons."
+    "Mega Massive Munitions Factory is one of the highest-damage Paragons.",
+    "v58 made Spike Storm ($7,000 → $8,000) and Carpet of Spikes ($41,000 → $45,000) more expensive."
    ],
    "normal": [
     "A 1-0-0 Spike Factory after a starter catches early leaks.",
@@ -10366,16 +10423,16 @@
       3000
      ],
      [
-      5950,
-      7000,
-      7560,
-      8400
+      6800,
+      8000,
+      8640,
+      9600
      ],
      [
-      34850,
-      41000,
-      44280,
-      49200
+      38250,
+      45000,
+      48600,
+      54000
      ]
     ],
     [
@@ -11575,7 +11632,8 @@
    "wiki-tower-beast",
    "wiki-camo-detection",
    "wiki-tower-stats",
-   "wiki-abilities"
+   "wiki-abilities",
+   "steam-v58"
   ],
   "upgrades": [
    [
@@ -11754,7 +11812,23 @@
    "leadText": "Adasaurus (x-2-x), Great White (3-x-x) or Pouākai (x-x-5); the staff and the other birds can't (birds need outside Lead popping).",
    "purple": "The staff can't pop Purple."
   },
-  "knowledge": [],
+  "knowledge": [
+   {
+    "name": "Earlybird",
+    "effect": "Your first Golden Eagle each game is cheaper.",
+    "cost": "Free"
+   },
+   {
+    "name": "Laser Beam Sharks",
+    "effect": "Great Whites also fire lasers while thrashing.",
+    "cost": "Free"
+   },
+   {
+    "name": "Philosoraptors",
+    "effect": "+1 to Velociraptor intelligence rolls; if all your Dinos are the same tier, each extra one makes them attack 10% faster (up to 30%).",
+    "cost": "Free"
+   }
+  ],
   "modeRoutes": {
    "chimps": {
     "path": "4-0-0",
@@ -11970,6 +12044,339 @@
     "kind": "changes",
     "cooldown": "25s",
     "text": "Covers the whole map, hits up to 600 Bloons, stuns longer, and the cooldown drops to 25s.",
+    "path": 1,
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "bloonscrapper",
+  "name": "Bloonscrapper",
+  "category": "Support",
+  "icon": "fan",
+  "tiers": {
+   "chimps": "C",
+   "boss": "C",
+   "normal": "B"
+  },
+  "bestRoute": "x-4-x",
+  "roles": [
+   "Stall",
+   "Income",
+   "MOAB"
+  ],
+  "confidence": "new",
+  "summary": "Support vacuum added in v58: slows bloons nearby, sucks up to 6 inside and shreds them, then blows damaged ones back out. Top path holds blimps (Omni-Scrapper), middle path strips Camo/Lead/Regrow and banks scrap for cash (Molten Maw), bottom path roams the map (Roving Instrument of Termination). Data from fan sites until the Bloons wiki is readable; still settling.",
+  "routes": [
+   {
+    "path": "x-4-x",
+    "kind": "optimal",
+    "name": "Scrap Belcher",
+    "note": "Strips Camo, Lead and Regrow from range, earns scrap cash every round (automatic since 58.1) and has two abilities on a shared cooldown: Scrap Launch (a heavy wastecube) and Recycle (scrap to cash). Consensus is still forming."
+   },
+   {
+    "path": "5-x-x",
+    "kind": "situational",
+    "name": "Omni-Scrapper",
+    "note": "Holds several MOAB-class bloons at once while still pulling in smaller ones: a blimp stall."
+   },
+   {
+    "path": "x-x-5",
+    "kind": "situational",
+    "name": "Roving Instrument of Termination",
+    "note": "Gives up holding bloons for a giant sawblade that roams the track and shreds everything it touches."
+   }
+  ],
+  "sources": [
+   "steam-v58",
+   "v58-patch-notes",
+   "v58-1-patch-notes",
+   "fan-bloonscrapper",
+   "bloxodes-bloonscrapper",
+   "igamemag-v58"
+  ],
+  "upgrades": [
+   [
+    "Suckier",
+    "Heavy Duty Suction",
+    "Xenofitted Bloonchipper",
+    "Super Warp Funnel",
+    "Omni-Scrapper"
+   ],
+   [
+    "Wider Maw",
+    "Metal Muncher",
+    "Scrap Chomper",
+    "Scrap Belcher",
+    "Molten Maw"
+   ],
+   [
+    "Long Range Suck",
+    "Larger Capacity",
+    "All-Terrain Vac",
+    "Red-Activated Grind Engine",
+    "Roving Instrument of Termination"
+   ]
+  ],
+  "tips": {
+   "chimps": [
+    "Too new for a CHIMPS consensus. Scrap Chomper (x-3-x) sees Camo and strips Camo, Regrow and Lead from bloons, which helps lead-blocked towers.",
+    "Its scrap income does nothing in CHIMPS beyond the Scrap Launch ability, so treat the middle path as utility, not a farm."
+   ],
+   "boss": [
+    "Top path is the blimp stall: Super Warp Funnel (4-x-x) holds a MOAB-class bloon and Omni-Scrapper holds several. Bosses themselves are not confirmed to be grabbable."
+   ],
+   "normal": [
+    "Scrap Chomper and Scrap Belcher bank scrap that pays out at the end of each round (automatic on tier 4 since 58.1), plus Recycle for an instant payout.",
+    "Bottom path roams: Red-Activated Grind Engine moves anywhere on the map and speeds up as bloons pop."
+   ]
+  },
+  "synergies": [
+   {
+    "unit": "rosalia",
+    "note": "A Tinker Target since v58: in her workshop radius it gains pierce, costs less, and the bottom path moves faster."
+   },
+   {
+    "unit": "glue",
+    "note": "Scrap Chomper strips Lead for everyone else, like Glue Strike does."
+   }
+  ],
+  "costs": {
+   "base": [
+    725,
+    850,
+    920,
+    1020
+   ],
+   "upgrades": [
+    [
+     [
+      300,
+      350,
+      380,
+      420
+     ],
+     [
+      385,
+      450,
+      485,
+      540
+     ],
+     [
+      2125,
+      2500,
+      2700,
+      3000
+     ],
+     [
+      8075,
+      9500,
+      10260,
+      11400
+     ],
+     [
+      36730,
+      43210,
+      46665,
+      51850
+     ]
+    ],
+    [
+     [
+      170,
+      200,
+      215,
+      240
+     ],
+     [
+      425,
+      500,
+      540,
+      600
+     ],
+     [
+      1020,
+      1200,
+      1295,
+      1440
+     ],
+     [
+      6120,
+      7200,
+      7775,
+      8640
+     ],
+     [
+      42500,
+      50000,
+      54000,
+      60000
+     ]
+    ],
+    [
+     [
+      130,
+      150,
+      160,
+      180
+     ],
+     [
+      555,
+      650,
+      700,
+      780
+     ],
+     [
+      935,
+      1100,
+      1190,
+      1320
+     ],
+     [
+      2550,
+      3000,
+      3240,
+      3600
+     ],
+     [
+      40800,
+      48000,
+      51840,
+      57600
+     ]
+    ]
+   ]
+  },
+  "detection": {
+   "camo": [
+    [
+     0,
+     3,
+     0
+    ]
+   ],
+   "camoText": "The base vacuum can't grab Camo. Scrap Chomper (x-3-x) sees Camo and strips it from bloons; other paths not confirmed yet.",
+   "lead": [
+    [
+     0,
+     2,
+     0
+    ]
+   ],
+   "leadText": "Metal Muncher (x-2-x) can shred Lead; Scrap Chomper (x-3-x) also strips Lead from bloons.",
+   "purple": "Not confirmed yet by our sources."
+  },
+  "knowledge": [],
+  "modeRoutes": {
+   "chimps": {
+    "path": "x-3-x",
+    "name": "Scrap Chomper",
+    "note": "Too new for a CHIMPS consensus. Scrap Chomper (x-3-x) sees Camo and strips Camo, Regrow and Lead from bloons, which helps lead-blocked towers."
+   },
+   "boss": {
+    "path": "4-x-x",
+    "name": "Super Warp Funnel",
+    "note": "Top path is the blimp stall: Super Warp Funnel (4-x-x) holds a MOAB-class bloon and Omni-Scrapper holds several. Bosses themselves are not confirmed to be grabbable."
+   },
+   "normal": {
+    "path": "x-4-x",
+    "name": "Scrap Belcher",
+    "note": "Scrap Chomper and Scrap Belcher bank scrap that pays out at the end of each round (automatic on tier 4 since 58.1), plus Recycle for an instant payout."
+   }
+  },
+  "upgradeInfo": [
+   [
+    {
+     "text": "Slows more bloons and pulls them in faster.",
+     "xp": null
+    },
+    {
+     "text": "More pierce; Ceramics and Rainbows are easier to pull in.",
+     "xp": null
+    },
+    {
+     "text": "Wider reach and more capacity; shreds MOAB-class bloons from a distance (range scales with tower range since 58.1).",
+     "xp": null
+    },
+    {
+     "text": "Sucks in a whole MOAB-class bloon, shreds it for a while and spits it out.",
+     "xp": null
+    },
+    {
+     "text": "Holds several MOAB-class bloons at once (ZOMGs too) and keeps pulling in small bloons.",
+     "xp": null
+    }
+   ],
+   [
+    {
+     "text": "Slows more bloons over a wider area.",
+     "xp": null
+    },
+    {
+     "text": "Shreds faster and can shred Lead bloons.",
+     "xp": null
+    },
+    {
+     "text": "Stops holding bloons; a stronger slow from range that strips Camo, Regrow and Lead, and banks scrap paid as cash at round end.",
+     "xp": null
+    },
+    {
+     "text": "Two abilities on one cooldown that spend all stored scrap: Scrap Launch and Recycle. Scrap also pays out every round (since 58.1).",
+     "xp": null
+    },
+    {
+     "text": "Launches molten cubes that leave slowing puddles and burn up badly damaged MOAB-class bloons.",
+     "xp": null
+    }
+   ],
+   [
+    {
+     "text": "Holds bloons longer and pulls from farther away.",
+     "xp": null
+    },
+    {
+     "text": "Holds more bloons at once.",
+     "xp": null
+    },
+    {
+     "text": "Becomes a hovering vacuum that chases bloons and slows everything around it.",
+     "xp": null
+    },
+    {
+     "text": "Roams the whole map, can hit MOAB-class, and moves and shreds faster as bloons (especially Reds) pop.",
+     "xp": null
+    },
+    {
+     "text": "Drops its capacity for a huge sawblade that shreds everything in its path.",
+     "xp": null
+    }
+   ]
+  ],
+  "abilities": [
+   {
+    "name": "Scrap Launch",
+    "upgrade": "Scrap Belcher",
+    "kind": "new",
+    "cooldown": "Not confirmed",
+    "text": "Spends all stored scrap to hurl a heavy wastecube at a target; more scrap means more power. Shares its cooldown with Recycle.",
+    "path": 1,
+    "tier": 4
+   },
+   {
+    "name": "Recycle",
+    "upgrade": "Scrap Belcher",
+    "kind": "new",
+    "cooldown": "Not confirmed",
+    "text": "Turns all stored scrap into cash right away. Shares its cooldown with Scrap Launch.",
+    "path": 1,
+    "tier": 4
+   },
+   {
+    "name": "Scrap Launch",
+    "upgrade": "Molten Maw",
+    "kind": "changes",
+    "cooldown": "Not confirmed",
+    "text": "The cube is now molten: it bursts into slowing puddles and burns up badly damaged MOAB-class bloons.",
     "path": 1,
     "tier": 5
    }

@@ -684,6 +684,41 @@
    "order": 26
   },
   {
+   "id": "scrapyard-derby",
+   "name": "Scrapyard Derby",
+   "difficulty": "Intermediate",
+   "traits": [
+    "One entrance, one exit",
+    "Two rows of concrete barriers",
+    "Tight zigzag in the middle"
+   ],
+   "summary": "Added in v58 alongside the Bloonscrapper: a demolition-derby arena where one long track winds across the whole map. Whether its barriers block line of sight or can be removed is not confirmed yet.",
+   "placement": "Build around the middle zigzag, where the track doubles back on itself and short-range towers cover several passes.",
+   "recommended": [
+    {
+     "upgrade": "Sniper Monkey",
+     "unit": "sniper",
+     "note": "Used in most of the first full mode clears (11 of 15)."
+    },
+    {
+     "upgrade": "Monkey Village",
+     "unit": "village",
+     "note": "Common support in those first clears (8 of 15)."
+    },
+    {
+     "upgrade": "Quincy",
+     "unit": "quincy",
+     "note": "The most used hero in those first clears."
+    }
+   ],
+   "modeNotes": {},
+   "sources": [
+    "fan-map-scrapyard-derby",
+    "steam-v58"
+   ],
+   "order": 27
+  },
+  {
    "id": "lost-crevasse",
    "name": "Lost Crevasse",
    "difficulty": "Intermediate",
@@ -705,7 +740,7 @@
    "sources": [
     "wiki-map-lost-crevasse"
    ],
-   "order": 27
+   "order": 28
   },
   {
    "id": "luminous-cove",
@@ -732,7 +767,7 @@
    "sources": [
     "wiki-map-luminous-cove"
    ],
-   "order": 28
+   "order": 29
   },
   {
    "id": "ancient-portal",
@@ -756,7 +791,7 @@
    "sources": [
     "wiki-map-ancient-portal"
    ],
-   "order": 29
+   "order": 30
   },
   {
    "id": "sulfur-springs",
@@ -780,7 +815,7 @@
    "sources": [
     "wiki-map-sulfur-springs"
    ],
-   "order": 30
+   "order": 31
   },
   {
    "id": "water-park",
@@ -809,7 +844,7 @@
    "sources": [
     "wiki-map-water-park"
    ],
-   "order": 31
+   "order": 32
   },
   {
    "id": "polyphemus",
@@ -834,7 +869,7 @@
    "sources": [
     "wiki-map-polyphemus"
    ],
-   "order": 32
+   "order": 33
   },
   {
    "id": "covered-garden",
@@ -857,7 +892,7 @@
    "sources": [
     "wiki-map-covered-garden"
    ],
-   "order": 33
+   "order": 34
   },
   {
    "id": "quarry",
@@ -882,7 +917,7 @@
    "sources": [
     "wiki-map-quarry"
    ],
-   "order": 34
+   "order": 35
   },
   {
    "id": "quiet-street",
@@ -910,7 +945,7 @@
    "sources": [
     "wiki-map-quiet-street"
    ],
-   "order": 35
+   "order": 36
   },
   {
    "id": "bloonarius-prime",
@@ -939,7 +974,7 @@
    "sources": [
     "wiki-map-bloonarius-prime"
    ],
-   "order": 36
+   "order": 37
   },
   {
    "id": "balance",
@@ -968,7 +1003,7 @@
    "sources": [
     "wiki-map-balance"
    ],
-   "order": 37
+   "order": 38
   },
   {
    "id": "encrypted",
@@ -997,7 +1032,7 @@
    "sources": [
     "wiki-map-encrypted"
    ],
-   "order": 38
+   "order": 39
   },
   {
    "id": "bazaar",
@@ -1022,7 +1057,7 @@
    "sources": [
     "wiki-map-bazaar"
    ],
-   "order": 39
+   "order": 40
   },
   {
    "id": "adoras-temple",
@@ -1048,7 +1083,7 @@
    "sources": [
     "wiki-map-adoras-temple"
    ],
-   "order": 40
+   "order": 41
   },
   {
    "id": "spring-spring",
@@ -1071,7 +1106,7 @@
    "sources": [
     "wiki-map-spring-spring"
    ],
-   "order": 41
+   "order": 42
   },
   {
    "id": "kartsndarts",
@@ -1094,7 +1129,7 @@
    "sources": [
     "wiki-map-kartsndarts"
    ],
-   "order": 42
+   "order": 43
   },
   {
    "id": "moon-landing",
@@ -1122,7 +1157,7 @@
    "sources": [
     "wiki-map-moon-landing"
    ],
-   "order": 43
+   "order": 44
   },
   {
    "id": "haunted",
@@ -1147,7 +1182,7 @@
    "sources": [
     "wiki-map-haunted"
    ],
-   "order": 44
+   "order": 45
   },
   {
    "id": "downstream",
@@ -1171,7 +1206,7 @@
    "sources": [
     "wiki-map-downstream"
    ],
-   "order": 45
+   "order": 46
   },
   {
    "id": "firing-range",
@@ -1200,7 +1235,7 @@
    "sources": [
     "wiki-map-firing-range"
    ],
-   "order": 46
+   "order": 47
   },
   {
    "id": "cracked",
@@ -1224,7 +1259,7 @@
    "sources": [
     "wiki-map-cracked"
    ],
-   "order": 47
+   "order": 48
   },
   {
    "id": "streambed",
@@ -1248,7 +1283,7 @@
    "sources": [
     "wiki-map-streambed"
    ],
-   "order": 48
+   "order": 49
   },
   {
    "id": "chutes",
@@ -1272,7 +1307,7 @@
    "sources": [
     "wiki-map-chutes"
    ],
-   "order": 49
+   "order": 50
   },
   {
    "id": "rake",
@@ -1301,7 +1336,7 @@
    "sources": [
     "wiki-map-rake"
    ],
-   "order": 50
+   "order": 51
   },
   {
    "id": "spice-islands",
@@ -1325,7 +1360,7 @@
    "sources": [
     "wiki-map-spice-islands"
    ],
-   "order": 51
+   "order": 52
   },
   {
    "id": "protect-the-yacht",
@@ -1353,7 +1388,7 @@
    "sources": [
     "wiki-map-protect-the-yacht"
    ],
-   "order": 52
+   "order": 53
   },
   {
    "id": "ship-capture",
@@ -1382,7 +1417,7 @@
    "sources": [
     "wiki-map-ship-capture"
    ],
-   "order": 53
+   "order": 54
   },
   {
    "id": "ascent",
@@ -1410,7 +1445,7 @@
    "sources": [
     "wiki-map-ascent"
    ],
-   "order": 54
+   "order": 55
   },
   {
    "id": "mushroom-grotto",
@@ -1434,7 +1469,7 @@
    "sources": [
     "wiki-map-mushroom-grotto"
    ],
-   "order": 55
+   "order": 56
   },
   {
    "id": "party-parade",
@@ -1462,7 +1497,7 @@
    "sources": [
     "wiki-map-party-parade"
    ],
-   "order": 56
+   "order": 57
   },
   {
    "id": "sunset-gulch",
@@ -1486,7 +1521,7 @@
    "sources": [
     "wiki-map-sunset-gulch"
    ],
-   "order": 57
+   "order": 58
   },
   {
    "id": "enchanted-glade",
@@ -1515,7 +1550,7 @@
    "sources": [
     "wiki-map-enchanted-glade"
    ],
-   "order": 58
+   "order": 59
   },
   {
    "id": "last-resort",
@@ -1540,7 +1575,7 @@
    "sources": [
     "wiki-map-last-resort"
    ],
-   "order": 59
+   "order": 60
   },
   {
    "id": "castle-revenge",
@@ -1564,7 +1599,7 @@
    "sources": [
     "wiki-map-castle-revenge"
    ],
-   "order": 60
+   "order": 61
   },
   {
    "id": "dark-path",
@@ -1589,7 +1624,7 @@
    "sources": [
     "wiki-map-dark-path"
    ],
-   "order": 61
+   "order": 62
   },
   {
    "id": "erosion",
@@ -1615,7 +1650,7 @@
    "sources": [
     "wiki-map-erosion"
    ],
-   "order": 62
+   "order": 63
   },
   {
    "id": "midnight-mansion",
@@ -1635,7 +1670,7 @@
    "sources": [
     "wiki-map-midnight-mansion"
    ],
-   "order": 63
+   "order": 64
   },
   {
    "id": "sunken-columns",
@@ -1663,7 +1698,7 @@
    "sources": [
     "wiki-map-sunken-columns"
    ],
-   "order": 64
+   "order": 65
   },
   {
    "id": "x-factor",
@@ -1687,7 +1722,7 @@
    "sources": [
     "wiki-map-x-factor"
    ],
-   "order": 65
+   "order": 66
   },
   {
    "id": "mesa",
@@ -1711,7 +1746,7 @@
    "sources": [
     "wiki-map-mesa"
    ],
-   "order": 66
+   "order": 67
   },
   {
    "id": "geared",
@@ -1736,7 +1771,7 @@
    "sources": [
     "wiki-map-geared"
    ],
-   "order": 67
+   "order": 68
   },
   {
    "id": "spillway",
@@ -1762,7 +1797,7 @@
    "sources": [
     "wiki-map-spillway"
    ],
-   "order": 68
+   "order": 69
   },
   {
    "id": "cargo",
@@ -1786,7 +1821,7 @@
    "sources": [
     "wiki-map-cargo"
    ],
-   "order": 69
+   "order": 70
   },
   {
    "id": "pats-pond",
@@ -1809,7 +1844,7 @@
    "sources": [
     "wiki-map-pats-pond"
    ],
-   "order": 70
+   "order": 71
   },
   {
    "id": "peninsula",
@@ -1833,7 +1868,7 @@
    "sources": [
     "wiki-map-peninsula"
    ],
-   "order": 71
+   "order": 72
   },
   {
    "id": "high-finance",
@@ -1857,7 +1892,7 @@
    "sources": [
     "wiki-map-high-finance"
    ],
-   "order": 72
+   "order": 73
   },
   {
    "id": "another-brick",
@@ -1881,7 +1916,7 @@
    "sources": [
     "wiki-map-another-brick"
    ],
-   "order": 73
+   "order": 74
   },
   {
    "id": "off-the-coast",
@@ -1910,7 +1945,7 @@
    "sources": [
     "wiki-map-off-the-coast"
    ],
-   "order": 74
+   "order": 75
   },
   {
    "id": "cornfield",
@@ -1933,7 +1968,7 @@
    "sources": [
     "wiki-map-cornfield"
    ],
-   "order": 75
+   "order": 76
   },
   {
    "id": "underground",
@@ -1956,7 +1991,7 @@
    "sources": [
     "wiki-map-underground"
    ],
-   "order": 76
+   "order": 77
   },
   {
    "id": "tricky-tracks",
@@ -1979,7 +2014,7 @@
    "sources": [
     "wiki-map-tricky-tracks"
    ],
-   "order": 77
+   "order": 78
   },
   {
    "id": "glacial-trail",
@@ -1998,7 +2033,7 @@
    "sources": [
     "wiki-map-glacial-trail"
    ],
-   "order": 78
+   "order": 79
   },
   {
    "id": "dark-dungeons",
@@ -2022,7 +2057,7 @@
    "sources": [
     "wiki-map-dark-dungeons"
    ],
-   "order": 79
+   "order": 80
   },
   {
    "id": "sanctuary",
@@ -2051,7 +2086,7 @@
    "sources": [
     "wiki-map-sanctuary"
    ],
-   "order": 80
+   "order": 81
   },
   {
    "id": "ravine",
@@ -2074,7 +2109,7 @@
    "sources": [
     "wiki-map-ravine"
    ],
-   "order": 81
+   "order": 82
   },
   {
    "id": "flooded-valley",
@@ -2098,7 +2133,7 @@
    "sources": [
     "wiki-map-flooded-valley"
    ],
-   "order": 82
+   "order": 83
   },
   {
    "id": "infernal",
@@ -2122,7 +2157,7 @@
    "sources": [
     "wiki-map-infernal"
    ],
-   "order": 83
+   "order": 84
   },
   {
    "id": "bloody-puddles",
@@ -2146,7 +2181,7 @@
    "sources": [
     "wiki-map-bloody-puddles"
    ],
-   "order": 84
+   "order": 85
   },
   {
    "id": "workshop",
@@ -2171,7 +2206,7 @@
    "sources": [
     "wiki-map-workshop"
    ],
-   "order": 85
+   "order": 86
   },
   {
    "id": "quad",
@@ -2195,7 +2230,7 @@
    "sources": [
     "wiki-map-quad"
    ],
-   "order": 86
+   "order": 87
   },
   {
    "id": "dark-castle",
@@ -2219,7 +2254,7 @@
    "sources": [
     "wiki-map-dark-castle"
    ],
-   "order": 87
+   "order": 88
   },
   {
    "id": "muddy-puddles",
@@ -2236,7 +2271,7 @@
    "sources": [
     "wiki-map-muddy-puddles"
    ],
-   "order": 88
+   "order": 89
   },
   {
    "id": "ouch",
@@ -2265,7 +2300,7 @@
    "sources": [
     "wiki-map-ouch"
    ],
-   "order": 89
+   "order": 90
   },
   {
    "id": "blons",
@@ -2295,7 +2330,7 @@
    "sources": [
     "wiki-map-blons"
    ],
-   "order": 90
+   "order": 91
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
- "patch": "57.4",
- "updated": "2026-10-29",
+ "patch": "58.1",
+ "updated": "2026-12-07",
  "changes": [
-  "Updated for v57.4 (57.1–57.4 fixes, including a big S.P.I.D.E.R. Monkey boss-damage nerf)",
-  "New Events tab: this week's boss, race, Odyssey and Contested Territory, live from Ninja Kiwi, plus a boss guide",
-  "Medal tracker, favourites and saved planner builds",
-  "\"What changed\" patch page and Freeplay scaling on the Rounds tab"
+  "Updated for v58.1: new Support tower Bloonscrapper (tower page, prices, upgrades) and the Intermediate map Scrapyard Derby",
+  "v58 balance: Glue Strike, Spike Storm and Carpet of Spikes pricier; M.A.D, Double Shot and Shimmer cheaper; Winter's Mercy buffed, Farwind Seer nerfed",
+  "Rosalia reworked around Tinker Targets; Brickell and Dan D'Monke nerfed",
+  "11 new Monkey Knowledge points; Mermonkey's Abyss Dweller pierce aura is now Monkey Knowledge (off in CHIMPS)"
  ],
  "imageDir": "img",
- "researched": "2026-10-29"
+ "researched": "2026-12-07"
 }

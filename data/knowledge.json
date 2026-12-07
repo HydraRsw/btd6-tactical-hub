@@ -531,7 +531,7 @@
    "id": "EmergencyUnlock",
    "name": "Emergency Unlock",
    "category": "Military",
-   "effect": "Ability that unlocks locked Dartlings and speeds their swivel (can interfere with hotkeys).",
+   "effect": "On/off toggle that unlocks locked Dartlings; the swivel speed boost lasts 15s after switching it on.",
    "points": 0,
    "mm": 0,
    "requires": [],
@@ -963,7 +963,7 @@
    "id": "CheaperDoubles",
    "name": "Cheaper Doubles",
    "category": "Magic",
-   "effect": "Double Shot costs $100 less.",
+   "effect": "Double Shot costs $50 less.",
    "points": 0,
    "mm": 0,
    "requires": [
@@ -1158,7 +1158,7 @@
    "id": "DeadlyTranquility",
    "name": "Deadly Tranquility",
    "category": "Magic",
-   "effect": "Bloonjitsu and Grandmaster Ninja throw an extra shuriken.",
+   "effect": "Your highest-tier (or first-placed) Bloonjitsu or Grandmaster Ninja throws an extra shuriken.",
    "points": 8,
    "mm": 500,
    "requires": [
@@ -1855,9 +1855,148 @@
     "Budget Cash Drops"
    ],
    "towers": []
+  },
+  {
+   "id": "Earlybird",
+   "name": "Earlybird",
+   "category": "Support",
+   "effect": "Your first Golden Eagle each game is cheaper.",
+   "points": 0,
+   "mm": 0,
+   "requires": [],
+   "towers": [
+    "beast"
+   ]
+  },
+  {
+   "id": "LaserBeamSharks",
+   "name": "Laser Beam Sharks",
+   "category": "Support",
+   "effect": "Great Whites also fire lasers while thrashing.",
+   "points": 0,
+   "mm": 0,
+   "requires": [
+    "Earlybird"
+   ],
+   "towers": [
+    "beast"
+   ]
+  },
+  {
+   "id": "Philosoraptors",
+   "name": "Philosoraptors",
+   "category": "Support",
+   "effect": "+1 to Velociraptor intelligence rolls; if all your Dinos are the same tier, each extra one makes them attack 10% faster (up to 30%).",
+   "points": 3,
+   "mm": 0,
+   "requires": [
+    "Laser Beam Sharks"
+   ],
+   "towers": [
+    "beast"
+   ]
+  },
+  {
+   "id": "CoralSharpening",
+   "name": "Coral Sharpening",
+   "category": "Magic",
+   "effect": "Abyss Dweller (3xx) and up give nearby towers more pierce (the old built-in aura).",
+   "points": 4,
+   "mm": 0,
+   "requires": [],
+   "towers": [
+    "mermonkey"
+   ],
+   "keyPick": true
+  },
+  {
+   "id": "MakeASplash",
+   "name": "Make a Splash",
+   "category": "Magic",
+   "effect": "Echosense stacks also make Mermonkey projectiles bigger.",
+   "points": 4,
+   "mm": 250,
+   "requires": [
+    "Coral Sharpening"
+   ],
+   "towers": [
+    "mermonkey"
+   ]
+  },
+  {
+   "id": "TheOceansChosen",
+   "name": "The Ocean's Chosen",
+   "category": "Magic",
+   "effect": "All Mermonkeys get 10% more range in water; a lone Mermonkey gets 10% cheaper upgrades and 50% longer freezes.",
+   "points": 8,
+   "mm": 1000,
+   "requires": [
+    "Make a Splash"
+   ],
+   "towers": [
+    "mermonkey"
+   ]
+  },
+  {
+   "id": "ExplosiveEntry",
+   "name": "Explosive Entry",
+   "category": "Military",
+   "effect": "If a base Mortar is your only non-hero tower, it fires twice as fast with 75% less pierce.",
+   "points": 0,
+   "mm": 0,
+   "requires": [],
+   "towers": [
+    "mortar"
+   ]
+  },
+  {
+   "id": "ComortaratedStrike",
+   "name": "Comortarated Strike",
+   "category": "Military",
+   "effect": "Ability that re-aims every Mortar at once.",
+   "points": 14,
+   "mm": 1000,
+   "requires": [],
+   "towers": [
+    "mortar"
+   ]
+  },
+  {
+   "id": "SunsEnlightenment",
+   "name": "Sun's Enlightenment",
+   "category": "Support",
+   "effect": "The Temple sacrifice screen shows what each category adds and marks in red the one that will not count.",
+   "points": 14,
+   "mm": 1000,
+   "requires": [],
+   "towers": [
+    "super"
+   ]
+  },
+  {
+   "id": "DegreesOfInsight",
+   "name": "Degrees of Insight",
+   "category": "Support",
+   "effect": "The Paragon confirmation shows the degree you will get (up to the best you have reached with that Paragon).",
+   "points": 14,
+   "mm": 1000,
+   "requires": [],
+   "towers": []
+  },
+  {
+   "id": "UnitedInOurDifferences",
+   "name": "United in our Differences",
+   "category": "Support",
+   "effect": "With no duplicate tower types placed, every tower attacks a little faster for each tower you have.",
+   "points": 20,
+   "mm": 2500,
+   "requires": [],
+   "towers": []
   }
  ],
  "sources": [
-  "wiki-monkey-knowledge"
+  "wiki-monkey-knowledge",
+  "steam-v58",
+  "fan-monkey-knowledge"
  ]
 }
