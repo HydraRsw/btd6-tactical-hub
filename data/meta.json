@@ -1,12 +1,13 @@
 {
- "patch": "58.1",
- "updated": "2026-12-07",
+ "patch": "58.2",
+ "updated": "2026-12-14",
  "changes": [
+  "Updated for v58.2 (bug fixes only): Absolute Zero's map-wide freeze works again, Xenofitted Bloonchipper stops targeting unseen DDTs, Rosalia and Psi/Silas fixes; no price or balance changes",
   "Updated for v58.1: new Support tower Bloonscrapper (tower page, prices, upgrades) and the Intermediate map Scrapyard Derby",
   "v58 balance: Glue Strike, Spike Storm and Carpet of Spikes pricier; M.A.D, Double Shot and Shimmer cheaper; Winter's Mercy buffed, Farwind Seer nerfed",
   "Rosalia reworked around Tinker Targets; Brickell and Dan D'Monke nerfed",
   "11 new Monkey Knowledge points; Mermonkey's Abyss Dweller pierce aura is now Monkey Knowledge (off in CHIMPS)"
  ],
  "imageDir": "img",
- "researched": "2026-12-07"
+ "researched": "2026-12-14"
 }

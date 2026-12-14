@@ -3926,7 +3926,14 @@
 "Updated for v58.1: new Support tower Bloonscrapper (tower page, prices, upgrades) and the Intermediate map Scrapyard Derby": "Actualizado para v58.1: nueva torre de Apoyo Bloonscrapper (página de torre, precios, mejoras) y el mapa Intermedio Scrapyard Derby",
 "v58 balance: Glue Strike, Spike Storm and Carpet of Spikes pricier; M.A.D, Double Shot and Shimmer cheaper; Winter's Mercy buffed, Farwind Seer nerfed": "Equilibrio de v58: Glue Strike, Spike Storm y Carpet of Spikes más caros; M.A.D, Tiro doble y Centelleo más baratos; Clemencia del Invierno mejorada, Vidente del Viento Lejano debilitado",
 "Rosalia reworked around Tinker Targets; Brickell and Dan D'Monke nerfed": "Rosalía rediseñada en torno a los Objetivos de Ajuste; Almirante Brickell y Dan D'Monke debilitados",
-"11 new Monkey Knowledge points; Mermonkey's Abyss Dweller pierce aura is now Monkey Knowledge (off in CHIMPS)": "11 puntos nuevos de Conocimiento Mono; el aura de perforación de Morador abisal del Tritomono ahora es Conocimiento Mono (desactivado en CHIMPS)"
+"11 new Monkey Knowledge points; Mermonkey's Abyss Dweller pierce aura is now Monkey Knowledge (off in CHIMPS)": "11 puntos nuevos de Conocimiento Mono; el aura de perforación de Morador abisal del Tritomono ahora es Conocimiento Mono (desactivado en CHIMPS)",
+"Bug-fix patch: Absolute Zero's map-wide freeze works again; no balance or price changes.": "Parche de arreglos: la congelación de todo el mapa de Cero absoluto vuelve a funcionar; sin cambios de equilibrio ni de precios.",
+"Absolute Zero (5-x-x Ice Monkey): the secondary map-wide freeze from its ability was not working at all and now works again.": "Cero absoluto (5-x-x Mono glacial): la congelación secundaria de todo el mapa de su habilidad no funcionaba en absoluto y ahora vuelve a funcionar.",
+"Xenofitted Bloonchipper (3-x-x Bloonscrapper): no longer aims at DDTs it can't see when the tower lacks Camo detection, so it stops wasting attacks.": "Xenofitted Bloonchipper (3-x-x Bloonscrapper): ya no apunta a DDT que no puede ver cuando la torre no tiene detección de Camuflaje, así que deja de desperdiciar ataques.",
+"Heli Pilot: tap controls work properly again on mobile.": "Helipiloto: los controles táctiles vuelven a funcionar bien en móvil.",
+"Rosalia: her level 11 Inspiration stacks are no longer blocked by terrain height.": "Rosalía: sus acumulaciones de Inspiración de nivel 11 ya no se bloquean por la altura del terreno.",
+"Psi and Silas: their MOAB-class effects now wear off correctly instead of lingering.": "Psi y Silas: sus efectos sobre los MOAB ahora terminan correctamente en vez de quedarse activos.",
+"Updated for v58.2 (bug fixes only): Absolute Zero's map-wide freeze works again, Xenofitted Bloonchipper stops targeting unseen DDTs, Rosalia and Psi/Silas fixes; no price or balance changes": "Actualizado a v58.2 (solo arreglos): la congelación de todo el mapa de Cero absoluto vuelve a funcionar, Xenofitted Bloonchipper deja de apuntar a DDT que no ve, arreglos de Rosalía y Psi/Silas; sin cambios de precios ni de equilibrio"
 },
 "patterns": [
 [

@@ -2,6 +2,41 @@
  "intro": "What changed in the current version, in plain words. Only gameplay changes are listed; cosmetic and store changes are left out. Each version links to the wiki's full notes.",
  "versions": [
   {
+   "version": "58.2",
+   "date": "2026-12-09",
+   "headline": "Bug-fix patch: Absolute Zero's map-wide freeze works again; no balance or price changes.",
+   "changes": [
+    {
+     "area": "Towers",
+     "unit": "ice",
+     "text": "Absolute Zero (5-x-x Ice Monkey): the secondary map-wide freeze from its ability was not working at all and now works again."
+    },
+    {
+     "area": "Towers",
+     "unit": "bloonscrapper",
+     "text": "Xenofitted Bloonchipper (3-x-x Bloonscrapper): no longer aims at DDTs it can't see when the tower lacks Camo detection, so it stops wasting attacks."
+    },
+    {
+     "area": "Towers",
+     "unit": "heli",
+     "text": "Heli Pilot: tap controls work properly again on mobile."
+    },
+    {
+     "area": "Heroes",
+     "unit": "rosalia",
+     "text": "Rosalia: her level 11 Inspiration stacks are no longer blocked by terrain height."
+    },
+    {
+     "area": "Heroes",
+     "unit": "psi",
+     "text": "Psi and Silas: their MOAB-class effects now wear off correctly instead of lingering."
+    }
+   ],
+   "sources": [
+    "v58-2-patch-notes"
+   ]
+  },
+  {
    "version": "58.1",
    "date": "2026-12-03",
    "headline": "Small follow-up: Bloonscrapper fixes and a Scrap Belcher buff.",
